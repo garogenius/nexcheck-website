@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { getAssetPath } from "@/lib/assets";
 import { FOOTER_LINKS } from "@/data/navigation";
 import { ShieldCheck, ArrowRight, CheckCircle2 } from "lucide-react";
 
@@ -44,7 +45,7 @@ export function Footer() {
             <Link href="/" className="inline-block mb-4">
               <div className="relative h-9 w-44">
                 <Image
-                  src="/brand/logo-dark.png"
+                  src={getAssetPath("/brand/logo-dark.png")}
                   alt="NexCheck Logo"
                   fill
                   sizes="180px"

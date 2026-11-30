@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { getAssetPath } from "@/lib/assets";
 import {
   ChevronDown,
   Menu,
@@ -119,7 +120,7 @@ export function Navbar() {
               >
                 <div className="relative h-10 w-44 sm:w-48 transition-transform group-hover:scale-[1.01]">
                   <Image
-                    src="/brand/logo-light.png"
+                    src={getAssetPath("/brand/logo-light.png")}
                     alt="NexCheck Logo"
                     fill
                     sizes="(max-width: 640px) 180px, 200px"

@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/assets";
 import {
   ShieldCheck,
   AlertTriangle,
@@ -175,7 +176,7 @@ print(enquiry.kyc_tier)     # "TIER_3"`,
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-white p-2">
                   <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-900">
                     <Image
-                      src="/brand/hero-key-visual.png"
+                      src={getAssetPath("/brand/hero-key-visual.png")}
                       alt="NexCheck Identity & Security Platform Interface"
                       fill
                       sizes="(max-width: 1024px) 100vw, 600px"

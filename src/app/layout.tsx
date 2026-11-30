@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "NexCheck Technologies" }],
   icons: {
-    icon: "/brand/logo-icon.png",
-    apple: "/brand/logo-icon.png",
+    icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/brand/logo-icon.png`,
+    apple: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/brand/logo-icon.png`,
   },
 };
 

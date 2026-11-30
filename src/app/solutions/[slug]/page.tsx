@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
+import { getAssetPath } from "@/lib/assets";
 import {
   ShieldCheck,
   AlertTriangle,
@@ -269,7 +270,7 @@ export default async function IndividualSolutionPage({ params }: PageProps) {
               </div>
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden mt-3 bg-slate-900 border border-slate-800">
                 <Image
-                  src={solution.illustrationImage}
+                  src={getAssetPath(solution.illustrationImage)}
                   alt={`${solution.shortTitle} System Architecture Visualization`}
                   fill
                   sizes="(max-width: 1200px) 100vw, 1200px"

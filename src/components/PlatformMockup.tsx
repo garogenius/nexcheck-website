@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import { getAssetPath } from "@/lib/assets";
 import {
   ShieldCheck,
   AlertTriangle,
@@ -35,7 +36,7 @@ export function PlatformMockup() {
           <div className="flex items-center gap-2 pl-3 border-l border-slate-700">
             <div className="relative w-24 h-6">
               <Image
-                src="/brand/logo-dark.png"
+                src={getAssetPath("/brand/logo-dark.png")}
                 alt="NexCheck Console"
                 fill
                 sizes="100px"
