@@ -43,6 +43,7 @@ export interface SolutionDetail {
     question: string;
     answer: string;
   }[];
+  illustrationImage?: string;
   relatedSolutions: string[];
 }
 
@@ -207,6 +208,7 @@ console.log(verification.confidenceScore); // 0.994`,
         answer: "NexCheck does not retain raw unencrypted biometric imagery permanently. Biometric hashes are salted and stored in zero-knowledge encrypted enclaves compliant with NDPR and GDPR standards.",
       },
     ],
+    illustrationImage: "/images/biometric-kyc-scan.jpg",
     relatedSolutions: ["fraud-detection", "bank-directory", "real-time-intelligence"],
   },
 
@@ -369,6 +371,7 @@ if (assessment.action === 'CHALLENGE') {
         answer: "NexCheck maintains an industry-leading false positive rate below 0.02%, preserving smooth user flows for trusted customers.",
       },
     ],
+    illustrationImage: "/images/fraud-radar-graph.jpg",
     relatedSolutions: ["identity-verification", "transaction-security", "real-time-intelligence"],
   },
 
@@ -523,6 +526,7 @@ console.log(enquiry.kycLevel); // "TIER_3"`,
         answer: "Yes, our Batch Name Enquiry API allows you to validate up to 1,000 accounts concurrently for payroll and high-volume payout systems.",
       },
     ],
+    illustrationImage: "/images/bank-directory-mesh.jpg",
     relatedSolutions: ["idempotency", "transaction-security", "real-time-intelligence"],
   },
 
@@ -682,6 +686,7 @@ console.log(response.isReplay); // false on first run, true on retry!`,
         answer: "No. NexCheck acts as an edge gateway layer, meaning your core backend services don't need any complex lock management tables.",
       },
     ],
+    illustrationImage: "/images/bank-directory-mesh.jpg",
     relatedSolutions: ["transaction-security", "bank-directory", "real-time-intelligence"],
   },
 
@@ -839,6 +844,7 @@ if (!verified) {
         answer: "Yes. Our cryptographic pipelines follow NIST SP 800-57, FIPS 140-2, and PCI-DSS v4.0 recommendations for transaction integrity.",
       },
     ],
+    illustrationImage: "/images/bank-directory-mesh.jpg",
     relatedSolutions: ["idempotency", "fraud-detection", "real-time-intelligence"],
   },
 
@@ -986,6 +992,7 @@ console.log(railStatus.degradedRails); // [{"bankCode": "000058", "latencyMs": 1
         answer: "No. All telemetry is cryptographically pseudonymized and aggregated. No personally identifiable information (PII) is ever shared across network members.",
       },
     ],
+    illustrationImage: "/images/fraud-radar-graph.jpg",
     relatedSolutions: ["bank-directory", "fraud-detection", "transaction-security"],
   },
 };

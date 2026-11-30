@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ShieldCheck,
   AlertTriangle,
@@ -252,6 +253,32 @@ export default async function IndividualSolutionPage({ params }: PageProps) {
             ))}
           </div>
         </section>
+
+        {/* VISUAL PRODUCT ILLUSTRATION */}
+        {solution.illustrationImage && (
+          <section className="mb-24">
+            <div className="bg-white rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-xl overflow-hidden">
+              <div className="flex items-center justify-between pb-3 px-2 border-b border-slate-100 text-xs text-slate-500 font-mono">
+                <span className="flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                  <span>NexCheck Operations Telemetry Preview • {solution.shortTitle}</span>
+                </span>
+                <span className="hidden sm:inline-block text-[11px] bg-slate-100 px-2.5 py-0.5 rounded text-slate-600 font-sans font-medium">
+                  High-Assurance Architecture
+                </span>
+              </div>
+              <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden mt-3 bg-slate-900 border border-slate-800">
+                <Image
+                  src={solution.illustrationImage}
+                  alt={`${solution.shortTitle} System Architecture Visualization`}
+                  fill
+                  sizes="(max-width: 1200px) 100vw, 1200px"
+                  className="object-cover object-center"
+                />
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* 4. HOW IT WORKS WORKFLOW */}
         <section className="mb-24">

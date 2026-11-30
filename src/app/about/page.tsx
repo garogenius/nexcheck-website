@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ShieldCheck,
   Target,
@@ -181,6 +182,18 @@ export default function AboutPage() {
               <p className="text-xs text-slate-600 leading-relaxed">
                 Customer identity records are processed within local data centers conforming strictly to NDPR mandates, ensuring sovereign compliance for regulated financial institutions.
               </p>
+            </div>
+          </div>
+
+          <div className="mt-8 rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-lg">
+            <div className="relative aspect-[16/9] w-full">
+              <Image
+                src="/images/bank-directory-mesh.jpg"
+                alt="NexCheck Distributed Banking Architecture"
+                fill
+                sizes="(max-width: 1200px) 100vw, 1200px"
+                className="object-cover object-center"
+              />
             </div>
           </div>
         </section>
