@@ -34,13 +34,13 @@ export function PlatformMockup() {
             <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
           </div>
           <div className="flex items-center gap-2 pl-3 border-l border-slate-700">
-            <div className="relative w-24 h-6">
+            <div className="flex items-center">
               <Image
                 src={getAssetPath("/brand/logo-dark.png")}
                 alt="NexCheck Console"
-                fill
-                sizes="100px"
-                className="object-contain object-left"
+                width={120}
+                height={23}
+                className="h-5 w-auto object-contain"
               />
             </div>
             <span className="hidden sm:inline-block px-2 py-0.5 rounded text-[11px] font-mono bg-slate-800 text-slate-300">

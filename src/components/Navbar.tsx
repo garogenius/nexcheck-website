@@ -118,13 +118,13 @@ export function Navbar() {
                 className="flex items-center gap-2 group focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-lg p-1"
                 aria-label="NexCheck Home"
               >
-                <div className="relative h-10 w-44 sm:w-48 transition-transform group-hover:scale-[1.01]">
+                <div className="flex items-center transition-transform group-hover:scale-[1.01]">
                   <Image
                     src={getAssetPath("/brand/logo-light.png")}
                     alt="NexCheck Logo"
-                    fill
-                    sizes="(max-width: 640px) 180px, 200px"
-                    className="object-contain object-left"
+                    width={190}
+                    height={36}
+                    className="h-8 sm:h-9 w-auto object-contain"
                     priority
                   />
                 </div>

@@ -43,13 +43,13 @@ export function Footer() {
           {/* Brand Column */}
           <div className="col-span-2">
             <Link href="/" className="inline-block mb-4">
-              <div className="relative h-9 w-44">
+              <div className="flex items-center">
                 <Image
                   src={getAssetPath("/brand/logo-dark.png")}
                   alt="NexCheck Logo"
-                  fill
-                  sizes="180px"
-                  className="object-contain object-left"
+                  width={180}
+                  height={34}
+                  className="h-8 w-auto object-contain"
                 />
               </div>
             </Link>
